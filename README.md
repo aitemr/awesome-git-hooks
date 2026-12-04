@@ -52,6 +52,7 @@ Git Hooks are scripts that run automatically every time a particular event occur
 - [commandbox-githooks](https://github.com/elpete/commandbox-githooks) - Git hooks for CommandBox CFML based projects.
 - [hooks4git](https://pypi.org/project/hooks4git/) - A simple, flexible and language agnostic git hook management approach.
 - [Commit Colors](https://github.com/sparkbox/commit-colors) - See a color swatch in your terminal every time you author a commit.
+- [open-pushscan](https://github.com/yu-ken0207/open-pushscan) - Stops commits and pushes that would make private details public: host names, local paths, personal data, keys, photo GPS and AI tool files.
 
 ## Articles
 
