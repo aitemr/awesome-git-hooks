@@ -1,0 +1,10 @@
+#!/bin/sh
+# Copy to .git/hooks/pre-commit in a test repository and make it executable.
+# Install once with Python 3.11+ in an environment on the commit's PATH.
+# python -m pip install "git+https://github.com/andreyborisovichbusiness-cmyk/agent-review-coordinator.git@bc0c287d30b4dbbca4a1279070467253f917fdd8"
+#
+# Check regular staged .md and .markdown blobs, including partially staged
+# edits. Exit 1 for a placeholder, 2 for an unreadable index or invalid input.
+# This text check can also match intentional placeholders inside examples.
+# It never opens links or rewrites files.
+exec agent-coordinator-staged
