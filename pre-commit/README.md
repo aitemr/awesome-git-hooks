@@ -11,6 +11,7 @@ git commit
 ## pre commit git hooks for:
 
 * [SwiftLint](https://github.com/aitemr/awesome-git-hooks/blob/master/pre-commit/pre-commit-swiftlint) - a tool to enforce Swift style and conventions.
+* [Agent Coordinator](pre-commit-markdown-links) - Check staged Markdown for empty link destinations and draft placeholders without opening URLs.
 
 ## support
 
